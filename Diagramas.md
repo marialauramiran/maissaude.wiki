@@ -20,4 +20,4 @@
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/b44c4f39-bca3-4d5f-9a31-8943859777d2)
 
-![image](https://github.com/marialauramiran/maissaude/assets/57109043/b5c2e9d2-b81d-4059-bcf8-0f4f70dd5938)
+![image](https://github.com/marialauramiran/maissaude/assets/57109043/228100da-c706-4c7c-bda6-916b6ce727c4)
