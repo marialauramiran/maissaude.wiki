@@ -2,7 +2,7 @@
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/4daefc64-fc8b-4b91-928b-251d1dc2e0e0)
 
-## Figura 1: Tela Login
+                                        ### Figura 1: Tela Login
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/d77d5f81-0347-4c5d-ab7e-d12317e07e4a)
 
