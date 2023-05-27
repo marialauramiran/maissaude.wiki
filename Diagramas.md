@@ -14,8 +14,6 @@
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/b0a3de83-58cf-4a78-b1d8-9cb1d0743b3c)
 
-![image](https://github.com/marialauramiran/maissaude/assets/57109043/32e82edc-d311-4232-849b-fa8cda267279)
-
 ### Diagramas de Classe ### 
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/b44c4f39-bca3-4d5f-9a31-8943859777d2)
