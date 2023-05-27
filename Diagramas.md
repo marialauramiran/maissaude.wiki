@@ -14,10 +14,10 @@
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/b0a3de83-58cf-4a78-b1d8-9cb1d0743b3c)
 
-![image](https://github.com/marialauramiran/maissaude/assets/57109043/a03c82d9-b149-4d3a-aa0e-df308da014fb)
+![image](https://github.com/marialauramiran/maissaude/assets/57109043/32e82edc-d311-4232-849b-fa8cda267279)
 
 ### Diagramas de Classe ### 
 
 ![image](https://github.com/marialauramiran/maissaude/assets/57109043/b44c4f39-bca3-4d5f-9a31-8943859777d2)
 
-![image](https://github.com/marialauramiran/maissaude/assets/57109043/228100da-c706-4c7c-bda6-916b6ce727c4)
+![image](https://github.com/marialauramiran/maissaude/assets/57109043/8271ccc0-ac16-482a-b07d-d6c8b2b07275)
